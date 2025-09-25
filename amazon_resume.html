@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kumar Ujjwal - Amazon Style Resume</title>
+  <style>
+    :root{
+      --amazon-black:#131921;
+      --amazon-dark:#232f3e;
+      --amazon-gold:#febd69;
+      --amazon-orange:#f08804;
+      --amazon-link:#007185;
+      --star:#ffa41c;
+      --success:#067d62;
+      --badge-blue:#26a6fe;
+      --badge-green:#007600;
+      --muted:#555;
+      --border:#e3e6e6;
+      --bg:#ffffff;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font:15px/1.6 Arial, Helvetica, sans-serif;color:#111;background:#f6f6f6}
+
+    /* Top Nav */
+    .nav{background:var(--amazon-black);color:#fff;padding:10px 16px;display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+    .nav .brand{font-weight:700;font-size:20px;letter-spacing:.5px}
+    .nav .search{flex:1;min-width:220px;display:flex}
+    .nav input{flex:1;padding:8px;border:none;border-radius:4px 0 0 4px}
+    .nav button{padding:8px 12px;border:none;background:var(--amazon-gold);border-radius:0 4px 4px 0;cursor:pointer}
+    .nav a{color:#fff;text-decoration:none;opacity:.9}
+
+    .subnav{background:var(--amazon-dark);color:#fff;padding:8px 16px;font-size:14px}
+
+    /* Layout */
+    .container{max-width:1180px;margin:18px auto;padding:0 16px}
+    .grid{display:grid;grid-template-columns:2fr 1fr;gap:22px}
+
+    /* Card */
+    .card{background:var(--bg);border:1px solid var(--border);border-radius:6px;box-shadow:0 1px 0 rgba(0,0,0,.04)}
+    .card .body{padding:18px}
+    .divider{height:1px;background:var(--border);margin:8px 0 16px}
+
+    /* Product header */
+    .title{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    .title h1{margin:0;font-size:28px}
+    .meta{color:#565959;font-size:13px}
+    .rating{color:var(--star);font-size:16px}
+    .small-gray{color:#777;font-size:12px}
+    .badges{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+    .badge{font-size:12px;padding:2px 8px;border-radius:12px;border:1px solid var(--border);display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+    .badge.choice{background:#232f3e;color:#fff;border-color:#232f3e}
+    .badge.green{background:#edfaf1;color:#0a6b3a;border-color:#b6e2c8}
+    .badge.pro{background:#fef3e2;color:#b45309;border-color:#fed7aa}
+
+    /* Two column left details */
+    h2.section{font-size:20px;margin:0 0 8px}
+    h3.role{margin:0;font-size:16px}
+    .row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+    .pill{display:inline-block;background:#eef2f7;border:1px solid #d7dfea;border-radius:999px;padding:2px 10px;font-size:12px;color:#334155}
+    .loc{color:#565959}
+    ul.bullets{margin:8px 0 12px 18px}
+
+    /* Right sidebar */
+    aside .pricebox{padding:16px;border:1px solid var(--border);border-radius:8px}
+    .instock{color:var(--badge-green);font-weight:700}
+    .qty{display:flex;align-items:center;gap:8px;margin:8px 0}
+    .qty select{padding:6px;border:1px solid var(--border);border-radius:6px}
+    .cta{display:flex;flex-direction:column;gap:10px;margin:14px 0}
+    .btn{padding:10px 14px;border-radius:8px;border:1px solid #d5d9d9;background:linear-gradient(#ffd814,#f9a41a);cursor:pointer;font-weight:700}
+    .btn.buy{background:linear-gradient(#ffa41c,#f08804)}
+
+    .sidebar-section{margin-top:16px}
+    .sidebar-section h4{margin:0 0 6px;font-size:16px}
+    .kv{margin:0;color:#333}
+    .kv small{display:block;color:#666}
+    .list-tight{margin:6px 0 0 18px}
+
+    .skills-grid{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+
+    a.link{color:var(--amazon-link);text-decoration:none}
+
+    /* Footer note */
+    .footnote{font-size:12px;color:#666;margin-top:10px}
+
+    /* Print styles */
+    @media print{
+      .nav,.subnav,.btn,.qty,.footnote{display:none !important}
+      body{background:#fff}
+      .container{margin:0;padding:0}
+      .grid{gap:16px}
+      .card,.pricebox{border-color:#ccc;box-shadow:none}
+    }
+
+    @media (max-width: 900px){
+      .grid{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+  <!-- Simulated Amazon header -->
+  <div class="nav">
+    <div class="brand">amazon</div>
+    <div class="search">
+      <input placeholder="find the perfect AI/ML engineer..." />
+      <button>Search</button>
+    </div>
+    <a href="#">Deals</a>
+    <a href="#">Account & Lists</a>
+    <a href="#">Returns</a>
+    <a href="#">Cart</a>
+  </div>
+  <div class="subnav">Deliver to Bangalore, India • Contact: +91-6205692410 • <a class="link" href="mailto:kumarujjwal9907@gmail.com" style="color:#fff;text-decoration:underline">kumarujjwal9907@gmail.com</a> • <a class="link" style="color:#fff;text-decoration:underline" href="https://linkedin.com/in/kumar-ujjwal" target="_blank" rel="noreferrer">linkedin.com/in/kumar-ujjwal</a> • <a class="link" style="color:#fff;text-decoration:underline" href="https://github.com/ujjwal2999" target="_blank" rel="noreferrer">github.com/ujjwal2999</a></div>
+
+  <div class="container">
+    <div class="grid">
+
+      <!-- LEFT: Main content -->
+      <section class="card">
+        <div class="body">
+          <div class="title">
+            <div>
+              <h1>Kumar Ujjwal</h1>
+              <div class="row small-gray">
+                <span>Brand: AI/ML Engineer</span>
+                <span>•</span>
+                <span class="rating">★★★★★</span>
+                <span class="small-gray">Top 2% GATE Ranker • 100+ students mentored • IIT Graduate</span>
+              </div>
+              <div class="badges">
+                <span class="badge choice">Amazon's Choice</span>
+                <span class="badge green">AI Certified</span>
+                <span class="badge pro">IIT Graduate</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="divider"></div>
+
+          <h2 class="section">Professional Summary</h2>
+          <p class="meta">AI/ML Engineer with an M.Tech in Artificial Intelligence from IIT Ropar (2025) and ranked in the top 2% in GATE CSE. Skilled in transformer architectures, ML/DL pipelines, and cloud AI solutions, with hands-on experience in research and deployment. Certified in Cloud, Data Science, and Generative AI. Open to opportunities in AI/ML Engineering, Data Science, NLP, and MLOps.</p>
+
+          <div class="divider"></div>
+
+          <h2 class="section">Experience</h2>
+
+          <article>
+            <div class="row" style="justify-content:space-between">
+              <h3 class="role">IIT Ropar - Teaching Assistant</h3>
+              <span class="loc">Ropar, Punjab • Jul 2024 - May 2025</span>
+            </div>
+            <ul class="bullets">
+              <li>Mentored 100+ students in DBMS, covering SQL, indexing, and ER models.</li>
+              <li>Conducted tutorials, evaluated assignments, and guided course projects.</li>
+              <li>Supported hands-on learning in Tinkering Lab for 50+ students.</li>
+            </ul>
+          </article>
+
+          <div class="divider"></div>
+
+          <h2 class="section">Projects</h2>
+
+          <article>
+            <h3 class="role">Customer Churn Prediction</h3>
+            <div class="row">
+              <span class="pill">Python</span>
+              <span class="pill">scikit-learn</span>
+              <span class="pill">XGBoost</span>
+              <span class="pill">SHAP</span>
+            </div>
+            <ul class="bullets">
+              <li>Developed an end-to-end ML pipeline for telecom churn prediction.</li>
+              <li>Performed feature engineering, trained multiple models, and improved accuracy.</li>
+              <li>Deployed model with explainability using SHAP for business insights.</li>
+            </ul>
+          </article>
+
+          <article style="margin-top:16px">
+            <h3 class="role">Transformer for NLP (Built from Scratch)</h3>
+            <div class="row">
+              <span class="pill">PyTorch</span>
+              <span class="pill">Transformers</span>
+              <span class="pill">NLP</span>
+              <span class="pill">Deep Learning</span>
+            </div>
+            <ul class="bullets">
+              <li>Implemented full Transformer architecture (multi-head attention, positional encoding, encoder-decoder stack) based on the "Attention is All You Need" paper.</li>
+              <li>Applied to NLP classification tasks and tuned hyperparameters for optimal performance.</li>
+              <li>Demonstrated deep understanding of state-of-the-art transformer mechanisms.</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <!-- RIGHT: Sidebar -->
+      <aside>
+        <div class="card">
+          <div class="body pricebox">
+            <div class="instock">Available Now</div>
+            <div class="qty">
+              <strong>Position:</strong>
+              <select>
+                <option>AI/ML Engineer</option>
+                <option>Data Scientist</option>
+                <option>NLP Engineer</option>
+                <option>MLOps Engineer</option>
+              </select>
+            </div>
+            <div class="cta">
+              <button class="btn">Schedule Interview</button>
+              <button class="btn buy">Hire Now</button>
+            </div>
+            <div class="small-gray">Recruiters who viewed this profile also viewed: <em>IIT graduates, AI specialists, and top GATE rankers</em>.</div>
+          </div>
+        </div>
+
+        <div class="card sidebar-section">
+          <div class="body">
+            <h4>EDUCATION</h4>
+            <p class="kv"><strong>Indian Institute of Technology (IIT) Ropar</strong><br><small>M.Tech in Artificial Intelligence • 2023 - 2025</small></p>
+            <p class="kv"><strong>Savitribai Phule Pune University</strong><br><small>B.E. in Computer Engineering • 2018 - 2022</small></p>
+          </div>
+        </div>
+
+        <div class="card sidebar-section">
+          <div class="body">
+            <h4>TECHNICAL SKILLS</h4>
+            <div class="skills-grid">
+              <span class="pill">Python</span>
+              <span class="pill">C++</span>
+              <span class="pill">SQL</span>
+              <span class="pill">PyTorch</span>
+              <span class="pill">TensorFlow</span>
+              <span class="pill">scikit-learn</span>
+              <span class="pill">XGBoost</span>
+              <span class="pill">Pandas</span>
+              <span class="pill">NumPy</span>
+              <span class="pill">Oracle Cloud</span>
+              <span class="pill">AWS</span>
+              <span class="pill">GCP</span>
+              <span class="pill">Git</span>
+              <span class="pill">Docker</span>
+              <span class="pill">Machine Learning</span>
+              <span class="pill">Deep Learning</span>
+              <span class="pill">NLP</span>
+              <span class="pill">Transformers</span>
+              <span class="pill">MLOps</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card sidebar-section">
+          <div class="body">
+            <h4>CERTIFICATIONS</h4>
+            <ul class="list-tight">
+              <li><strong>Oracle Cloud Infrastructure 2025</strong><br><small>Multicloud Architect Professional</small></li>
+              <li><strong>Oracle Cloud Infrastructure 2025</strong><br><small>Data Science Professional</small></li>
+              <li><strong>Oracle Cloud Infrastructure 2025</strong><br><small>Generative AI Professional</small></li>
+              <li><strong>Oracle Cloud Infrastructure 2025</strong><br><small>AI Foundations Associate</small></li>
+              <li><strong>Anthropic</strong><br><small>Introduction to Model Context Protocol</small></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="card sidebar-section">
+          <div class="body">
+            <h4>ACHIEVEMENTS</h4>
+            <ul class="list-tight">
+              <li><strong>Top 2% GATE 2023 Ranker</strong><br><small>Computer Science Engineering</small></li>
+              <li><strong>Research Experience</strong><br><small>Multiple ML/DL projects including Transformer implementation</small></li>
+              <li><strong>Teaching Excellence</strong><br><small>Mentored 100+ students at IIT Ropar</small></li>
+            </ul>
+            <p class="footnote">View profile: <a class="link" href="https://linkedin.com/in/kumar-ujjwal" target="_blank" rel="noreferrer">linkedin.com/in/kumar-ujjwal</a></p>
+          </div>
+        </div>
+      </aside>
+
+    </div>
+  </div>
+</body>
+</html>
